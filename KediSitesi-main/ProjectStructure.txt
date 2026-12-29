@@ -1,0 +1,29 @@
+KediSitesi/
+|-- database/
+|   `-- database.db
+|-- public/
+|   |-- index.html
+|   |-- index/
+|   |   `-- index.css
+|   |-- Components/
+|   |   |-- layout.css
+|   |   `-- layout.js
+|   |-- Görseller/
+|   |-- Kedi öner/
+|   |   |-- KediÖner.css
+|   |   |-- KediÖner.html
+|   |   `-- KediÖner.js
+|   |-- KediBakımı/
+|   |   |-- KediBakımı.css
+|   |   `-- KediBakımı.html
+|   |-- Kediklopedi/
+|   |   |-- Kediklopedi.css
+|   |   `-- Kediklopedi.html
+|   `-- SahiplenmeTesti/
+|       |-- SahiplenmeTesti.css
+|       |-- SahiplenmeTesti.html
+|       `-- SahiplenmeTesti.js
+|-- package.json
+|-- package-lock.json
+|-- ProjectStructure.txt
+`-- database.zip

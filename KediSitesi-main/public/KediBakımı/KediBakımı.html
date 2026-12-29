@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedi Bakımı</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../Components/layout.css">
+    <link rel="stylesheet" href="./KediBakımı.css">
+</head>
+<body>
+    <div id="navbar-box">
+        <nav class="navbar row g-0 flex-nowrap">
+            <div id="Logo" class="col-12 col-lg-5 col-xl-4">
+                <button id="button" type="button"><i class="fa-solid fa-bars"></i></button>
+                <a class="brand" href="../index/index.html"><img src="../Görseller/Miyavistan.png" alt="Miyavistan Logo"><span class="d-none d-sm-inline">Miyavistan</span></a>
+            </div>
+            <div class="nav-links col-lg-7 col-xl-8 d-none d-lg-flex">
+                <a href="./KediBakımı.html"><i class="fa-solid fa-heart-pulse fa-xl"></i> Kedi Bakımı</a>
+                <a href="../Kediklopedi/Kediklopedi.html"><i class="fa-solid fa-book-open fa-xl"></i> Kediklopedi</a>
+                <a href="../SahiplenmeTesti/SahiplenmeTesti.html"><i class="fa-solid fa-shield-cat"></i> Sahiplenme Testi</a>
+                <a href="../Kedi öner/KediÖner.html"><i class="fa-solid fa-heart fa-xl"></i> Sana Uygun Kedi</a>
+            </div>
+        </nav>
+    </div>
+    <div id="sidebar-box">
+        <aside id="Yan_menü" class="Yan_menü">
+            <a href="../index/index.html#Biz-Kimiz">Biz Kimiz</a>
+            <a href="../index/index.html#Amacimiz">Amacımız</a>
+            <a href="../index/index.html#Vizyonumuz">Vizyonumuz</a>
+            <a href="../Kediklopedi/Kediklopedi.html#KediAnatomisi">Kedi Anatomisi</a>
+            <a href="../Kediklopedi/Kediklopedi.html#KediDavranışı">Kedi Davranışları</a>
+            <a href="../Kediklopedi/Kediklopedi.html#KediDesenleri">Tüy Renkleri ve Desenleri</a>
+            <a href="../Kediklopedi/Kediklopedi.html#KediTarihi">Kedi Tarihi</a>
+            <a href="#beslenme-aciklama">Beslenme</a>
+            <a href="#tuy-temizlik-aciklama">Tüy ve Temizlik Bakımı</a>
+            <a href="#oyun-egzersiz-aciklama">Oyun ve Egzersiz</a>
+            <a href="#saglik-aciklama">Sağlık ve Veteriner Kontrolleri</a>
+        </aside>
+    </div>
+
+    <main class="bakim-sayfa">
+        <section class="bakim-baslik">
+            <h1>Kedi Bakımı</h1>
+            <div class="sayfa-aciklama">
+                <h2>Sağlıklı patiler</h2>
+                <p>Beslenme, temizlik, oyun ve sağlık konularında kedinizin günlük bakımını keşfedin.</p>
+            </div>
+        </section>
+
+        <ul class="bakim-kartlari">
+            <li>
+                <a class="bakim-karti" href="#beslenme-aciklama">
+                    <img src="../Görseller/Beslenme.jpg" alt="Beslenen kediler">
+                    <div class="bakim-bilgileri">
+                        <h2>Beslenme</h2>
+                    </div>
+                </a>
+            </li>
+
+            <li>
+                <a class="bakim-karti" href="#tuy-temizlik-aciklama">
+                    <img src="../Görseller/temizlik.jpg" alt="Tüy bakımı yapan kedi">
+                    <div class="bakim-bilgileri">
+                        <h2>Tüy ve Temizlik Bakımı</h2>
+                    </div>
+                </a>
+            </li>
+
+            <li>
+                <a class="bakim-karti" href="#oyun-egzersiz-aciklama">
+                    <img src="../Görseller/Egzersiz.jpg" alt="Oyun oynayan kedi">
+                    <div class="bakim-bilgileri">
+                        <h2>Oyun ve Egzersiz</h2>
+                    </div>
+                </a>
+            </li>
+
+            <li>
+                <a class="bakim-karti" href="#saglik-aciklama">
+                    <img src="../Görseller/sağlık.jpg" alt="Veteriner kontrolü">
+                    <div class="bakim-bilgileri">
+                        <h2>Sağlık ve Veteriner Kontrolleri</h2>
+                    </div>
+                </a>
+            </li>
+        </ul>
+
+        <ul class="bakim-aciklamalari">
+            <li id="beslenme-aciklama" class="bakim-aciklama">
+                <h2>Beslenme</h2>
+                <div class="beslenme-icerik">
+                    <ul>
+                        <li>Kedinin yaşına ve ihtiyaçlarına uygun kaliteli mama seçilmelidir. Yavru, yetişkin ve yaşlı kedilerin besin ihtiyaçları farklı olduğundan mama seçimi kedinin yaşam evresine göre yapılmalıdır.</li>
+                        <li>Temiz su her zaman ulaşılabilir olmalıdır. Kedilerin yeterli miktarda su tüketmesi sağlıkları açısından önemlidir. Bu nedenle su kapları düzenli olarak temizlenmeli ve taze suyla doldurulmalıdır.</li>
+                        <li>Beslenme saatleri düzenli tutulmalı ve porsiyonlar kontrol edilmelidir. Kedinin günlük mama miktarı yaşına, kilosuna ve hareketliliğine göre ayarlanmalıdır. Aşırı beslenme kilo alımına ve çeşitli sağlık sorunlarına yol açabilir.</li>
+                    </ul>
+                    <img class="beslenme-gorsel" src="../Görseller/Doğrubeslenme.jpeg" alt="Doğru beslenme">
+                </div>
+            </li>
+
+            <li id="tuy-temizlik-aciklama" class="bakim-aciklama">
+                <h2>Tüy ve Temizlik Bakımı</h2>
+                <div class="bakim-icerik">
+                    <ul>
+                        <li>Tüyler düzenli olarak taranmalıdır. Tarama işlemi ölü tüylerin uzaklaştırılmasına, tüylerin karışmasının önlenmesine ve deri sağlığının korunmasına yardımcı olur.</li>
+                        <li>Tırnaklar gerektiğinde dikkatlice kesilmelidir. Aşırı uzayan tırnaklar kedinin yürümesini zorlaştırabilir ve eşyalara takılarak yaralanmalara neden olabilir.</li>
+                        <li>Kum kabı düzenli olarak temiz tutulmalıdır. Kirli kum kapları kedinin tuvalet alışkanlıklarını olumsuz etkileyebilir. Bu nedenle atıklar günlük olarak temizlenmeli ve kum belirli aralıklarla yenilenmelidir.</li>
+                    </ul>
+                    <img class="bakim-gorsel" src="../Görseller/Bakım.jpeg" alt="Tüy ve temizlik bakımı">
+                </div>
+            </li>
+
+            <li id="oyun-egzersiz-aciklama" class="bakim-aciklama">
+                <h2>Oyun ve Egzersiz</h2>
+                <div class="bakim-icerik">
+                    <ul>
+                        <li>Kedilere her gün kısa ve güvenli oyun süreleri ayrılmalıdır. Birlikte oynanan oyunlar kedilerin enerjilerini atmalarına yardımcı olurken sahipleriyle aralarındaki bağı da güçlendirir.</li>
+                        <li>Oyuncaklar kedinin yaşına ve karakterine uygun seçilmelidir. Toplar, tüy oyuncakları ve interaktif oyuncaklar kedilerin avlanma içgüdülerini harekete geçirerek oyun sürecini daha eğlenceli hâle getirir.</li>
+                        <li>Düzenli hareket kilo kontrolünü ve zihinsel aktiviteyi destekler. Oyun ve egzersiz eksikliği zamanla kilo artışına ve can sıkıntısına neden olabilir. Bu nedenle kedilerin hareket edebilecekleri güvenli alanlar oluşturulmalıdır.</li>
+                    </ul>
+                    <img class="bakim-gorsel" src="../Görseller/OyunVeEgzersiz.jpeg" alt="Oyun ve egzersiz">
+                </div>
+            </li>
+
+            <li id="saglik-aciklama" class="bakim-aciklama">
+                <h2>Sağlık ve Veteriner Kontrolleri</h2>
+                <div class="bakim-icerik">
+                    <ul>
+                        <li>Aşı takibi ve parazit kontrolleri ihmal edilmemelidir. Kedilerin yaşına, yaşam koşullarına ve sağlık durumuna uygun koruyucu uygulamalar veteriner hekim tarafından planlanmalıdır.</li>
+                        <li>Rutin veteriner ziyaretleri düzenli olarak yaptırılmalıdır. Düzenli kontroller, henüz belirgin belirtiler göstermeyen sağlık sorunlarının erken fark edilmesine yardımcı olabilir..</li>
+                        <li>Beslenme veya davranışta değişiklik olduğunda veterinere danışılmalıdır. İştahsızlık, aşırı su tüketimi, halsizlik veya tuvalet alışkanlıklarında değişiklik gibi belirtiler sağlık sorunlarının habercisi olabilir.</li>
+                    </ul>
+                    <img class="bakim-gorsel" src="../Görseller/Veteriner.jpeg" alt="Sağlık ve veteriner kontrolleri">
+                </div>
+            </li>
+        </ul>
+    </main>
+
+    <div id="footer-box">
+        <footer class="footer">
+            <span><a href=""><i class="fa-brands fa-instagram fa-2xl"></i>@Miyavistan</a></span>
+            <span><a href=""><i class="fa-brands fa-x-twitter fa-2xl"></i>@Miyavistan</a></span>
+            <span><a href=""><i class="fa-brands fa-facebook fa-2xl"></i>@Miyavistan</a></span>
+        </footer>
+    </div>
+    <script src="../Components/layout.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #C5610F;
+    font-family: Arial, sans-serif;
+}
+
+.bakim-sayfa {
+    min-height: 70vh;
+    padding: 40px 20px 60px;
+}
+
+.bakim-baslik {
+    max-width: 900px;
+    margin: 0 auto 28px;
+    text-align: center;
+}
+
+.bakim-baslik h1 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: clamp(42px, 7vw, 82px);
+    font-weight: 900;
+}
+
+.bakim-baslik p {
+    margin: 0;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.bakim-kartlari {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    list-style: none;
+}
+
+.bakim-karti {
+    display: block;
+    overflow: hidden;
+    background-color: #FF8929;
+    border: 3px solid #8f4308;
+    border-radius: 16px;
+    scroll-margin-top: 120px;
+    color: #333333;
+    text-decoration: none;
+}
+
+.bakim-karti:hover {
+    color: #ffffff;
+}
+
+.bakim-karti img {
+    width: 100%;
+    height: 180px;
+    display: block;
+    object-fit: cover;
+}
+
+.bakim-bilgileri {
+    min-height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 8px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.bakim-bilgileri h2 {
+    margin: 0;
+    font-size: 23px;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.bakim-bilgileri p {
+    margin: 0;
+    line-height: 1.45;
+}
+
+.bakim-aciklamalari {
+    max-width: 1100px;
+    margin: 24px auto 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    list-style: none;
+}
+
+.bakim-aciklama {
+    padding: 4px 18px;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+    background: #a34900;
+    color: #ffffff;
+    scroll-margin-top: 120px;
+}
+
+.bakim-aciklama h2 {
+    width: fit-content;
+    margin: -10px 0 4px;
+    padding: 8px 14px;
+    border: 3px solid #8f4308;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #000000;
+    font-size: 26px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.bakim-aciklama ul {
+    margin: 0;
+    padding-left: 6px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+#beslenme-aciklama {
+    display: block;
+}
+
+.beslenme-icerik {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    align-items: center;
+    gap: 16px;
+}
+
+.beslenme-gorsel {
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    justify-self: start;
+    margin-top: -35px;
+}
+
+.bakim-icerik {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    align-items: center;
+    gap: 16px;
+}
+
+.bakim-gorsel {
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    justify-self: end;
+    margin-top: -30px;
+}
+
+.bakim-aciklama ul li {
+    margin-bottom: 30px;
+}
+
+@media (max-width: 700px) {
+    .bakim-sayfa {
+        padding: 28px 14px 40px;
+    }
+
+    .bakim-baslik h1 {
+        font-size: 42px;
+    }
+
+    .bakim-baslik p {
+        font-size: 16px;
+    }
+
+    .bakim-kartlari {
+        grid-template-columns: 1fr;
+    }
+
+    .bakim-karti img {
+        height: 180px;
+    }
+
+    .beslenme-icerik {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .bakim-icerik {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .beslenme-gorsel {
+        width: 230px;
+        justify-self: end;
+    }
+
+
+    .bakim-bilgileri {
+        min-height: auto;
+    }
+}
